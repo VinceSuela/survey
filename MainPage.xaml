@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="survey_counter.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label
+                Text="1. How often do you get distracted while studying?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num1Always"
+                    Text="Always" 
+                    Clicked="num1AlwaysClicked"/>
+
+                <Button
+                    x:Name="num1Often"
+                    Text="Often" 
+                    Clicked="num1OftenClicked"/>
+
+                <Button
+                    x:Name="num1Sometimes"
+                    Text="Sometimes" 
+                    Clicked="num1SometimesClicked"/>
+
+                <Button
+                    x:Name="num1Rarely"
+                    Text="Rarely" 
+                    Clicked="num1RarelyClicked"/>
+
+                <Button
+                    x:Name="num1Never"
+                    Text="Never" 
+                    Clicked="num1NeverClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="2. How difficult is it for you to stay focused during study sessions?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+
+                <Button
+                    x:Name="num2VeryDifficult"
+                    Text="Very Difficult" 
+                    Clicked="num2VeryDifficultClicked"/>
+
+                <Button
+                    x:Name="num2Difficult"
+                    Text="Difficult" 
+                    Clicked="num2DifficultClicked"/>
+
+                <Button
+                    x:Name="num2Neutral"
+                    Text="Neutral" 
+                    Clicked="num2NeutralClicked"/>
+
+                <Button
+                    x:Name="num2Easy"
+                    Text="Easy" 
+                    Clicked="num2EasyClicked"/>
+
+                <Button
+                    x:Name="num2VeryEasy"
+                    Text="Very Easy" 
+                    Clicked="num2VeryEasyClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="3. Do you often lose track of time while studying or doing other activities (e.g., gaming, phone use)?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num3Always"
+                    Text="Always" 
+                    Clicked="num3AlwaysClicked"/>
+
+                <Button
+                    x:Name="num3Often"
+                    Text="Often" 
+                    Clicked="num3OftenClicked"/>
+
+                <Button
+                    x:Name="num3Sometimes"
+                    Text="Sometimes" 
+                    Clicked="num3SometimesClicked"/>
+
+                <Button
+                    x:Name="num3Rarely"
+                    Text="Rarely" 
+                    Clicked="num3RarelyClicked"/>
+
+                <Button
+                    x:Name="num3Never"
+                    Text="Never" 
+                    Clicked="num3NeverClicked"/>
+            </HorizontalStackLayout>
+  
+            <Label
+                Text="4. Do you follow a structured study schedule (e.g., planned intervals or time blocks)?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                <Button
+                    x:Name="num4Yes"
+                    Text="Yes" 
+                    Clicked="num4YesClicked"/>
+
+                <Button
+                    x:Name="num4No"
+                    Text="No" 
+                    Clicked="num4NoClicked"/>
+            </HorizontalStackLayout>
+
+            <Label
+                Text="5. How motivated are you to study regularly?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+            
+                <Button
+                    x:Name="num5VeryMotivated"
+                    Text="Very Motivated" 
+                    Clicked="num5VeryMotivatedClicked"/>
+
+                <Button
+                    x:Name="num5Motivated"
+                    Text="Motivated" 
+                    Clicked="num5MotivatedClicked"/>
+
+                <Button
+                    x:Name="num5Neutral"
+                    Text="Neutral" 
+                    Clicked="num5NeutralClicked"/>
+
+                <Button
+                    x:Name="num5UnMotivated"
+                    Text="UnMotivated" 
+                    Clicked="num5UnMotivatedClicked"/>
+
+                <Button
+                    x:Name="num5VeryUnMotivated"
+                    Text="Very UnMotivated" 
+                    Clicked="num5VeryUnMotivatedClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="6. Do you find traditional studying methods (e.g., reading notes, reviewing handouts) engaging?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num6VeryEngaging"
+                    Text="Very Engaging" 
+                    Clicked="num6VeryEngagingClicked"/>
+
+                <Button
+                    x:Name="num6Engaging"
+                    Text="Engaging" 
+                    Clicked="num6EngagingClicked"/>
+
+                <Button
+                    x:Name="num6Neutral"
+                    Text="Neutral" 
+                    Clicked="num6NeutralClicked"/>
+                
+                <Button
+                    x:Name="num6NotEngaging"
+                    Text="Not Engaging" 
+                    Clicked="num6NotEngagingClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="7. How difficult is it for you to create your own reviewer or practice questions?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num7VeryDifficult"
+                    Text="Very Difficult" 
+                    Clicked="num7VeryDifficultClicked"/>
+
+                <Button
+                    x:Name="num7Difficult"
+                    Text="Difficult" 
+                    Clicked="num7DifficultClicked"/>
+
+                <Button
+                    x:Name="num7Neutral"
+                    Text="Neutral" 
+                    Clicked="num7NeutralClicked"/>
+
+                <Button
+                    x:Name="num7Easy"
+                    Text="Easy" 
+                    Clicked="num7EasyClicked"/>
+
+                <Button
+                    x:Name="num7VeryEasy"
+                    Text="Very Easy" 
+                    Clicked="num7VeryEasyClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="8. What challenges do you commonly face when reviewing? (Select all that apply)"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num8HardToCreateReviewer"
+                    Text="Hard to Create Reviewer" 
+                    Clicked="num8HardToCreateReviewerClicked"/>
+
+                <Button
+                    x:Name="num8LackOfPracticeQuestions"
+                    Text="Lack of Practice Questions" 
+                    Clicked="num8LackOfPracticeQuestionsClicked"/>
+
+                <Button
+                    x:Name="num8TimeConsuming"
+                    Text="Time Consuming" 
+                    Clicked="num8TimeConsumingClicked"/>
+
+                <Button
+                    x:Name="num8DontKnowWhatToFocusOn"
+                    Text="Don't Know What to Focus On" 
+                    Clicked="num8DontKnowWhatToFocusOnClicked"/>
+
+                <Button
+                    x:Name="num8EasilyGetBored"
+                    Text="Easily Get Bored" 
+                    Clicked="num8EasilyGetBoredClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="9. Do you feel that your current study methods are enough to fully understand your lessons?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+
+                <Button
+                    x:Name="num9Yes"
+                    Text="Yes" 
+                    Clicked="num9YesClicked"/>
+
+                <Button
+                    x:Name="num9Sometimes"
+                    Text="Sometimes" 
+                    Clicked="num9SometimesClicked"/>
+
+                <Button
+                    x:Name="num9No"
+                    Text="No" 
+                    Clicked="num9NoClicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label
+                Text="10. How effective is your current way of reviewing for quizzes or exams?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+                
+                <Button
+                    x:Name="num10VeryEffective"
+                    Text="Very Effective" 
+                    Clicked="num10VeryEffectiveClicked" />
+                
+                <Button
+                    x:Name="num10Effective"
+                    Text="Effective" 
+                    Clicked="num10EffectiveClicked" />
+                
+                <Button
+                    x:Name="num10Neutral"
+                    Text="Neutral" 
+                    Clicked="num10NeutralClicked" />
+                
+                <Button
+                    x:Name="num10NotEffective"
+                    Text="Not Effective" 
+                    Clicked="num10NotEffectiveClicked" />
+            </HorizontalStackLayout>
+  
+            <Label
+                Text="11. Would tools that automatically generate practice questions from your study materials help improve your learning?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+
+                <Button
+                    x:Name="num11Yes"
+                    Text="Yes" 
+                    Clicked="num11YesClicked"/>
+
+                <Button
+                    x:Name="num11Maybe"
+                    Text="Maybe" 
+                    Clicked="num11MaybeClicked"/>
+
+                <Button
+                    x:Name="num11No"
+                    Text="No" 
+                    Clicked="num11NoClicked"/>
+                   
+            </HorizontalStackLayout>
+
+            <Label
+                Text="12. Would you use a mobile app that combines AI-generated quizzes, structured study timer (e.g., Pomodoro), and game-based breaks for motivation?"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <HorizontalStackLayout>
+
+                <Button
+                    x:Name="num12Yes"
+                    Text="Yes" 
+                    Clicked="num12YesClicked"/>
+
+                <Button
+                    x:Name="num12Maybe"
+                    Text="Maybe" 
+                    Clicked="num12MaybeClicked"/>
+
+                <Button
+                    x:Name="num12No"
+                    Text="No" 
+                    Clicked="num12NoClicked"/>
+                   
+            </HorizontalStackLayout>
+                          
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
